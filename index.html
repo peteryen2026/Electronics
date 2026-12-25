@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>電子學（一）課程網站</title>
+<meta name="claude:search" content="電子學課程的單頁網站，供修課學生查詢每週進度、評分方式、實驗與作業規定及參考書。以電阻色碼區分五個單元。">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f6f8;--card:#fff;--ink:#132a3a;--mute:#546776;--line:#cfdae2;--link:#0b63a8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1b24;--card:#172734;--ink:#e6eef3;--mute:#9db0be;--line:#2c4252;--link:#72c0ff}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1b24;--card:#172734;--ink:#e6eef3;--mute:#9db0be;--line:#2c4252;--link:#72c0ff}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.75 "Noto Sans TC",system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:40px 20px}
+h1{font-size:clamp(2.4rem,9vw,4rem);font-weight:900;line-height:1.15;margin:0}
+h2{font-size:1.4rem;margin:56px 0 16px}
+a{color:var(--link)}
+p{margin:8px 0}
+.res{display:flex;align-items:center;margin:24px 0}
+.res i{height:3px;background:var(--mute);flex:1}
+.res div{display:flex;justify-content:center;gap:14px;background:#d9bd8c;border-radius:18px;padding:0 24px;height:44px}
+.res b{width:10px}
+nav{display:flex;flex-wrap:wrap;gap:18px}
+details{background:var(--card);border:1px solid var(--line);border-left:12px solid var(--c);margin:10px 0;padding:12px 16px}
+summary{cursor:pointer;font-weight:500}
+summary span{float:right;color:var(--mute);font-weight:400}
+ul{padding-left:20px}
+table{width:100%;border-collapse:collapse}
+td{border-bottom:1px solid var(--line);padding:9px 4px}
+td:last-child{text-align:right}
+</style>
+</head>
+<body>
+<main>
+<h1>電子學（一）</h1>
+<p>從二極體到運算放大器：學會看懂電路、算出偏壓、設計放大器。</p>
+<div class="res" aria-hidden="true"><i></i><div><b style="background:#7a4a24"></b><b style="background:#c62f2f"></b><b style="background:#e8821e"></b><b style="background:#f2cc21"></b><b style="background:#2e8b57"></b></div><i></i></div>
+<nav><a href="#info">課程資訊</a><a href="#weeks">每週進度</a><a href="#grade">評分方式</a><a href="#rules">作業與實驗</a><a href="#help">教材與求助</a></nav>
+
+<h2 id="info">課程資訊</h2>
+<table>
+<tr><td>授課教師</td><td>○○○ 老師</td></tr>
+<tr><td>上課時間與教室</td><td>星期○ 第○–○節，○○館 ○○○ 室</td></tr>
+<tr><td>先修科目</td><td>電路學、微積分</td></tr>
+</table>
+
+<h2 id="weeks">每週進度</h2>
+<p>點選單元可展開。顏色依電阻色碼排列：棕 1、紅 2、橙 3、黃 4、綠 5。</p>
+<details style="--c:#7a4a24" open><summary>單元 1　半導體與二極體 <span>第 1–4 週</span></summary><ul><li>第 1 週：課程介紹、半導體物理</li><li>第 2 週：PN 接面</li><li>第 3 週：二極體模型與分析</li><li>第 4 週：整流、截波與稽納穩壓</li></ul></details>
+<details style="--c:#c62f2f"><summary>單元 2　雙極性電晶體 BJT <span>第 5–8 週</span></summary><ul><li>第 5 週：結構與操作區</li><li>第 6 週：直流偏壓</li><li>第 7 週：小訊號模型</li><li>第 8 週：單級放大器</li></ul></details>
+<details style="--c:#e8821e"><summary>期中考與 MOSFET <span>第 9–13 週</span></summary><ul><li>第 9 週：期中考（單元 1–2）</li><li>第 10 週：單元 3，MOSFET 結構與特性</li><li>第 11 週：直流偏壓</li><li>第 12 週：小訊號模型</li><li>第 13 週：CS、CG、CD 放大器</li></ul></details>
+<details style="--c:#f2cc21"><summary>單元 4　運算放大器 <span>第 14–15 週</span></summary><ul><li>第 14 週：理想運放與基本組態</li><li>第 15 週：積分器、微分器與非理想特性</li></ul></details>
+<details style="--c:#2e8b57"><summary>單元 5　頻率響應與總複習 <span>第 16–18 週</span></summary><ul><li>第 16 週：波德圖與截止頻率</li><li>第 17 週：總複習</li><li>第 18 週：期末考</li></ul></details>
+
+<h2 id="grade">評分方式</h2>
+<table>
+<tr><td>作業</td><td>20%</td></tr>
+<tr><td>小考</td><td>10%</td></tr>
+<tr><td>實驗與報告</td><td>15%</td></tr>
+<tr><td>期中考</td><td>25%</td></tr>
+<tr><td>期末考</td><td>30%</td></tr>
+</table>
+
+<h2 id="rules">作業與實驗規定</h2>
+<ul>
+<li>作業於公布後一週內繳交，遲交每天扣 10 分，超過三天不收。</li>
+<li>可以討論解題方向，但計算與報告必須自己完成。</li>
+<li>實驗前先完成預習與電路模擬（LTspice 免費）。</li>
+<li>接線或改線前先關閉電源；通電前確認電源電壓、限流與元件極性。</li>
+<li>禁止在實驗桌飲食。元件冒煙或發燙時，立即斷電並告知助教。</li>
+</ul>
+
+<h2 id="help">教材與求助</h2>
+<ul>
+<li>教科書：Sedra &amp; Smith，<cite>Microelectronic Circuits</cite></li>
+<li>參考書：Neamen，<cite>Microelectronics: Circuit Analysis and Design</cite></li>
+<li>模擬軟體：<a href="https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html" target="_blank" rel="noopener">LTspice 下載頁</a></li>
+<li>老師晤談時間：星期○ ○○:○○–○○:○○</li>
+<li>助教信箱：ta@example.edu.tw</li>
+</ul>
+<p>來信請在主旨寫上學號、姓名和問題主題。</p>
+</main>
+</body>
+</html>
